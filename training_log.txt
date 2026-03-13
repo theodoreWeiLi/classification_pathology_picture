@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/theodoreli/Nutstore Files/DPT/education/nus/PHM5009 oncology/second_half_semester/assignment/Mini Project/train_classifier.py", line 27, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter / logs
+.ipynb_checkpoints/
+*.log
+
+# Project artifacts
+outputs/
+Data/
+
+# Optional large binaries
+*.pth
